@@ -1,364 +1,78 @@
-﻿
-@{
+﻿@{
     ViewBag.Title = "Services";
 }
- # Popular Auto Services - Services Page (HTML + CSS)
-
-```html
-<!-- SERVICES HERO -->
-<section class="services-hero">
-
-    <div class="services-hero-overlay">
-
-        <h1>OUR SERVICES</h1>
-
-        <p>
-            Professional MOT testing, vehicle servicing,
-            diagnostics, tyre works, repairs, and bodywork solutions.
-        </p>
-
+<section class="page-hero">
+    <img src="~/Images/site/repairs.jpg" width="1200" height="800" alt="" class="hero-photo" />
+    <div class="wrap">
+        <h1>Our Services</h1>
+        <p>Professional MOT testing, vehicle servicing, diagnostics, tyre works, repairs, and bodywork solutions.</p>
     </div>
-
 </section>
+<div class="hazard"></div>
 
-
-<!-- SERVICES SECTION -->
-<section class="services-page-section">
-
-    <div class="services-page-container">
-
-        <!-- CARD 1 -->
-        <div class="service-page-card">
-
-            <div class="service-page-image">
-                <img src="~/Images/MOT.png" alt="">
-            </div>
-
-            <div class="service-page-content">
-
+<section class="section">
+    <div class="wrap service-rows">
+        <div class="split reveal" id="mot">
+            <div class="split-photo"><img src="~/Images/site/mot.jpg" width="1200" height="800" alt="Technicians reading MOT test equipment" loading="lazy" /></div>
+            <div class="split-text">
                 <h2>MOT Testing</h2>
-
-                <p>
-                    DVSA approved MOT testing for all vehicle types with
-                    fast turnaround and trusted inspection services.
-                </p>
-
-                <a href="#">Read More</a>
-
+                <p>DVSA approved MOT testing for all vehicle types with fast turnaround and trusted inspection services.</p>
+                <a class="button" href="@Url.Action("MOT", "Home")">About MOT testing</a>
             </div>
-
         </div>
-
-
-        <!-- CARD 2 -->
-        <div class="service-page-card reverse">
-
-            <div class="service-page-image">
-                <img src="~/Images/vehicleRepair.png" alt="">
+        <div class="split reveal" id="repairs">
+            <div class="split-photo"><img src="~/Images/site/repairs.jpg" width="1200" height="800" alt="Technician working under a car bonnet" loading="lazy" /></div>
+            <div class="split-text">
+                <h2>Vehicle Repairs &amp; Servicing</h2>
+                <p>Complete vehicle servicing and repair solutions using modern equipment and experienced technicians.</p>
+                <a class="button" href="@Url.Action("Contact", "Home")">Book this service</a>
             </div>
-
-            <div class="service-page-content">
-
-                <h2>Vehicle Repairs & Servicing</h2>
-
-                <p>
-                    Complete vehicle servicing and repair solutions using
-                    modern equipment and experienced technicians.
-                </p>
-
-                <a href="#">Read More</a>
-
-            </div>
-
         </div>
-
-
-        <!-- CARD 3 -->
-        <div class="service-page-card">
-
-            <div class="service-page-image">
-                <img src="~/Images/Break.png" alt="">
+        <div class="split reveal" id="brakes">
+            <div class="split-photo"><img src="~/Images/site/brakes.jpg" width="1200" height="800" alt="Brake disc and exhaust under inspection" loading="lazy" /></div>
+            <div class="split-text">
+                <h2>Brakes &amp; Exhaust</h2>
+                <p>Brake inspections, replacements, exhaust repairs, and complete safety checks for better performance.</p>
+                <a class="button" href="@Url.Action("Contact", "Home")">Book this service</a>
             </div>
-
-            <div class="service-page-content">
-
-                <h2>Brakes & Exhaust</h2>
-
-                <p>
-                    Brake inspections, replacements, exhaust repairs,
-                    and complete safety checks for better performance.
-                </p>
-
-                <a href="#">Read More</a>
-
-            </div>
-
         </div>
-
-
-        <!-- CARD 4 -->
-        <div class="service-page-card reverse">
-
-            <div class="service-page-image">
-                <img src="~/Images/Tyreworks.png" alt="">
-            </div>
-
-            <div class="service-page-content">
-
+        <div class="split reveal" id="tyres">
+            <div class="split-photo"><img src="~/Images/site/tyres.jpg" width="1200" height="800" alt="Technician fitting a wheel" loading="lazy" /></div>
+            <div class="split-text">
                 <h2>Tyre Works</h2>
-
-                <p>
-                    Tyre fitting, balancing, puncture repairs, and wheel
-                    alignment services for all makes and models.
-                </p>
-
-                <a href="#">Read More</a>
-
+                <p>Tyre fitting, balancing, puncture repairs, and wheel alignment services for all makes and models.</p>
+                <a class="button" href="@Url.Action("Tyres", "Home")">See tyre services</a>
             </div>
-
         </div>
-
-
-        <!-- CARD 5 -->
-        <div class="service-page-card">
-
-            <div class="service-page-image">
-                <img src="~/Images/MecElectrical.png" alt="">
+        <div class="split reveal" id="electrical">
+            <div class="split-photo"><img src="~/Images/site/electrical.jpg" width="1200" height="800" alt="Technician testing vehicle electrics" loading="lazy" /></div>
+            <div class="split-text">
+                <h2>Mechanical &amp; Electrical Works</h2>
+                <p>Advanced diagnostics and professional mechanical &amp; electrical repair services for all vehicles.</p>
+                <a class="button" href="@Url.Action("Contact", "Home")">Book this service</a>
             </div>
-
-            <div class="service-page-content">
-
-                <h2>Mechanical & Electrical Works</h2>
-
-                <p>
-                    Advanced diagnostics and professional mechanical &
-                    electrical repair services for all vehicles.
-                </p>
-
-                <a href="#">Read More</a>
-
-            </div>
-
         </div>
-
-
-        <!-- CARD 6 -->
-        <div class="service-page-card reverse">
-
-            <div class="service-page-image">
-                <img src="~/Images/BodyWork.png" alt="">
+        <div class="split reveal" id="bodywork">
+            <div class="split-photo"><img src="~/Images/site/bodywork.jpg" width="1200" height="800" alt="Technician preparing a car body panel" loading="lazy" /></div>
+            <div class="split-text">
+                <h2>Body Work &amp; Repairs</h2>
+                <p>Professional accident repairs, paintwork, dent removal, and body restoration services.</p>
+                <a class="button" href="@Url.Action("Contact", "Home")">Book this service</a>
             </div>
-
-            <div class="service-page-content">
-
-                <h2>Body Work & Repairs</h2>
-
-                <p>
-                    Professional accident repairs, paintwork, dent removal,
-                    and body restoration services.
-                </p>
-
-                <a href="#">Read More</a>
-
-            </div>
-
         </div>
-
     </div>
-
 </section>
 
-
-<!-- EXTRA SERVICES -->
-<section class="extra-services-section">
-
-    <h2>Additional Services</h2>
-
-    <div class="extra-services-grid">
-
-        <div class="extra-box">Oil & Filter Change</div>
-        <div class="extra-box">Air Conditioning Recharge</div>
-        <div class="extra-box">Shock Absorbers</div>
-        <div class="extra-box">Hunter Wheel Alignment</div>
-        <div class="extra-box">ADAS Dynamic Calibration</div>
-        <div class="extra-box">Sensor Check</div>
-
+<section class="section section-tint">
+    <div class="wrap">
+        <div class="section-head"><h2>Additional Services</h2></div>
+        <ul class="tiles">
+            <li>Oil &amp; Filter Change</li>
+            <li>Air Conditioning Recharge <small>R134A Gas / R1234YF Gas</small></li>
+            <li>Shock Absorbers</li>
+            <li>Hunter Tracker Wheel Alignment</li>
+            <li>ADAS Dynamic Calibration</li>
+            <li>Sensor Check</li>
+        </ul>
     </div>
-
 </section>
- 
-
-<style>
-/* HERO */
-.services-hero {
-    width: 100%;
-    height: 420px;
-
-    background:
-    linear-gradient(rgba(0,0,0,0.70), rgba(0,0,0,0.70)),
-    url('images/services-banner.jpg');
-
-    background-size: cover;
-    background-position: center;
-
-    display: flex;
-    justify-content: center;
-    align-items: center;
-
-    text-align: center;
-}
-
-.services-hero-overlay h1 {
-    color: #fff;
-    font-size: 35px;
-    font-weight: 800;
-    margin-bottom: 20px;
-}
-
-.services-hero-overlay p {
-    color: #fff;
-    font-size: 22px;
-    max-width: 800px;
-    line-height: 1.8;
-}
-
-
-/* MAIN SECTION */
-.services-page-section {
-    background: #f5f1f1;
-    padding: 80px 70px;
-}
-
-.services-page-container {
-    display: flex;
-    flex-direction: column;
-    gap: 50px;
-}
-
-
-/* CARD */
-.service-page-card {
-    display: flex;
-    align-items: center;
-    gap: 40px;
-
-    background: #fff;
-
-    border-radius: 25px;
-
-    overflow: hidden;
-
-    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
-
-    transition: 0.4s ease;
-}
-
-.service-page-card:hover {
-    transform: translateY(-8px);
-}
-
-.reverse {
-    flex-direction: row-reverse;
-}
-
-
-/* IMAGE */
-.service-page-image {
-    flex: 1;
-}
-
-.service-page-image img {
-    width: 100%;
-    height: 420px;
-    object-fit: cover;
-    display: block;
-}
-
-
-/* CONTENT */
-.service-page-content {
-    flex: 1;
-    padding: 40px;
-}
-
-.service-page-content h2 {
-    font-size: 35px;
-    color: #b00017;
-    margin-bottom: 20px;
-}
-
-.service-page-content p {
-    font-size: 20px;
-    color: #222;
-    line-height: 1.9;
-    margin-bottom: 35px;
-}
-
-.service-page-content a {
-    display: inline-block;
-
-    background: #b00017;
-    color: #fff;
-
-    padding: 15px 35px;
-
-    text-decoration: none;
-
-    font-size: 18px;
-    font-weight: 700;
-
-    border-radius: 8px;
-
-    transition: 0.3s ease;
-}
-
-.service-page-content a:hover {
-    background: #000;
-}
-
-
-/* EXTRA SERVICES */
-.extra-services-section {
-    background: #b00017;
-    padding: 80px 70px;
-}
-
-.extra-services-section h2 {
-    text-align: center;
-    color: #fff;
-    font-size: 35px;
-    margin-bottom: 45px;
-}
-
-.extra-services-grid {
-    display: grid;
-    grid-template-columns: repeat(3,1fr);
-    gap: 30px;
-}
-
-.extra-box {
-    background: #000;
-    color: #fff;
-
-    min-height: 100px;
-
-    display: flex;
-    justify-content: center;
-    align-items: center;
-
-    text-align: center;
-
-    padding: 20px;
-
-    font-size: 20px;
-    font-weight: 600;
-
-    transition: 0.3s ease;
-}
-
-.extra-box:hover {
-    background: #d1001f;
-    transform: translateY(-6px);
-}
-
-</style>

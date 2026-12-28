@@ -1,476 +1,72 @@
-﻿
-@{
+﻿@{
     ViewBag.Title = "MOT";
 }
-
-
-
-# Popular Auto Services MOT Page Design (HTML + CSS)
-
-```html
-<!-- MOT HERO -->
-<section class="mot-hero">
-
-    <div class="mot-hero-overlay">
-
-        <h1>MOT TESTING</h1>
-
-        <p>
-            Reliable DVSA approved MOT testing centre in East Kilbride.
-        </p>
-
+<section class="page-hero">
+    <img src="~/Images/site/mot-bay.jpg" width="1200" height="800" alt="" class="hero-photo" />
+    <div class="wrap">
+        <h1>MOT Testing</h1>
+        <p>Reliable DVSA approved MOT testing centre in East Kilbride.</p>
     </div>
-
+</section>
+<div class="hazard"></div>
+<section class="section">
+    <div class="wrap split reveal">
+        <div class="split-photo"><img src="~/Images/site/mot.jpg" width="1200" height="800" alt="Technicians reading MOT test equipment" loading="lazy" /></div>
+        <div class="split-text">
+            <h2>Professional <span>MOT Testing</span></h2>
+            <p>At Popular Auto Services, we provide professional and reliable MOT testing services for all vehicle types. Our experienced technicians ensure your vehicle meets all safety and environmental standards required by DVSA regulations.</p>
+            <p>Using modern equipment and advanced diagnostics, we perform thorough inspections with quick turnaround times and honest guidance for any repairs required.</p>
+            <ul class="ticks">
+                <li>DVSA Approved Testing Centre</li>
+                <li>Fast MOT Inspections</li>
+                <li>Experienced MOT Technicians</li>
+                <li>Affordable Pricing</li>
+            </ul>
+        </div>
+    </div>
 </section>
 
-
-<!-- MOT INTRO -->
-<section class="mot-intro-section">
-
-    <div class="mot-intro-container">
-
-        <!-- LEFT -->
-        <div class="mot-image">
-            <img src="~/Images/MOT.png" alt="MOT Testing">
-        </div>
-
-        <!-- RIGHT -->
-        <div class="mot-content">
-
-            <h2>
-                Professional <span>MOT Testing</span>
-            </h2>
-
-            <p>
-                At Popular Auto Services, we provide professional and reliable
-                MOT testing services for all vehicle types. Our experienced
-                technicians ensure your vehicle meets all safety and environmental
-                standards required by DVSA regulations.
-            </p>
-
-            <p>
-                Using modern equipment and advanced diagnostics, we perform
-                thorough inspections with quick turnaround times and honest
-                guidance for any repairs required.
-            </p>
-
-
-            <!-- FEATURES -->
-            <div class="mot-features">
-
-                <div class="mot-feature-box">
-                    <img src="~/Images/ListIcon.png" alt="">
-                    <span>DVSA Approved Testing Centre</span>
-                </div>
-
-                <div class="mot-feature-box">
-                    <img src="~/Images/ListIcon.png" alt="">
-                    <span>Fast MOT Inspections</span>
-                </div>
-
-                <div class="mot-feature-box">
-                    <img src="~/Images/ListIcon.png" alt="">
-                    <span>Experienced MOT Technicians</span>
-                </div>
-
-                <div class="mot-feature-box">
-                    <img src="~/Images/ListIcon.png" alt="">
-                    <span>Affordable Pricing</span>
-                </div>
-
-            </div>
-
-        </div>
-
+<section class="section section-tint">
+    <div class="wrap">
+        <div class="section-head"><h2>Our MOT Process</h2></div>
+        <ol class="steps">
+            <li class="step step-plain reveal">
+                <h3>Book Appointment</h3>
+                <p>Schedule your MOT test online or by phone at your convenience.</p>
+            </li>
+            <li class="step step-plain reveal">
+                <h3>Vehicle Inspection</h3>
+                <p>Comprehensive safety and emissions inspection by our experts.</p>
+            </li>
+            <li class="step step-plain reveal">
+                <h3>Results &amp; Guidance</h3>
+                <p>Detailed MOT results with honest recommendations if repairs are needed.</p>
+            </li>
+        </ol>
     </div>
-
 </section>
 
-
-<!-- PROCESS -->
-<section class="mot-process-section">
-
-    <h2>Our MOT Process</h2>
-
-    <div class="mot-process-grid">
-
-        <div class="mot-process-box">
-            <div class="mot-number">01</div>
-            <h3>Book Appointment</h3>
-            <p>
-                Schedule your MOT test online or by phone at your convenience.
-            </p>
-        </div>
-
-        <div class="mot-process-box">
-            <div class="mot-number">02</div>
-            <h3>Vehicle Inspection</h3>
-            <p>
-                Comprehensive safety and emissions inspection by our experts.
-            </p>
-        </div>
-
-        <div class="mot-process-box">
-            <div class="mot-number">03</div>
-            <h3>Results & Guidance</h3>
-            <p>
-                Detailed MOT results with honest recommendations if repairs are needed.
-            </p>
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- INCLUDED CHECKS -->
-<section class="mot-checks-section">
-
-    <div class="mot-checks-container">
-
-        <!-- LEFT -->
-        <div class="mot-checks-content">
-
+<section class="section">
+    <div class="wrap split reveal">
+        <div class="split-text">
             <h2>What We Check</h2>
-
-            <div class="mot-check-list">
-
-                <div class="mot-check-item">
-                    <img src="~/Images/ListIcon.png" alt="">
-                    <span>Brakes & Brake Performance</span>
-                </div>
-
-                <div class="mot-check-item">
-                    <img src="~/Images/ListIcon.png" alt="">
-                    <span>Lights & Electrical Systems</span>
-                </div>
-
-                <div class="mot-check-item">
-                    <img src="~/Images/ListIcon.png" alt="">
-                    <span>Tyres & Wheel Alignment</span>
-                </div>
-
-                <div class="mot-check-item">
-                    <img src="~/Images/ListIcon.png" alt="">
-                    <span>Steering & Suspension</span>
-                </div>
-
-                <div class="mot-check-item">
-                    <img src="~/Images/ListIcon.png" alt="">
-                    <span>Exhaust Emissions</span>
-                </div>
-
-                <div class="mot-check-item">
-                    <img src="~/Images/ListIcon.png" alt="">
-                    <span>Seatbelts & Safety Components</span>
-                </div>
-
-            </div>
-
+            <ul class="ticks">
+                <li>Brakes &amp; Brake Performance</li>
+                <li>Lights &amp; Electrical Systems</li>
+                <li>Tyres &amp; Wheel Alignment</li>
+                <li>Steering &amp; Suspension</li>
+                <li>Exhaust Emissions</li>
+                <li>Seatbelts &amp; Safety Components</li>
+            </ul>
         </div>
-
-        <!-- RIGHT -->
-        <div class="mot-check-image">
-            <img src="~/Images/Mot2.png" alt="MOT Check">
-        </div>
-
+        <div class="split-photo"><img src="~/Images/site/mot-bay.jpg" width="1200" height="800" alt="Car on an MOT testing ramp" loading="lazy" /></div>
     </div>
-
 </section>
-
-
-<!-- CTA -->
-<section class="mot-cta-section">
-
-    <h2>Book Your MOT Test Today</h2>
-
-    <p>
-        Trusted MOT testing and vehicle inspections with fast turnaround.
-    </p>
-
-    <a href="#">BOOK NOW</a>
-
+<section class="cta">
+    <img src="~/Images/site/repairs.jpg" width="1200" height="800" alt="" class="hero-photo" loading="lazy" />
+    <div class="wrap">
+        <h2>Book Your MOT Test Today</h2>
+        <p>Trusted MOT testing and vehicle inspections with fast turnaround.</p>
+        <a class="button button-yellow" href="@Url.Action("Contact", "Home")">Book now</a>
+    </div>
 </section>
- 
-<style>
-
-/* HERO */
-.mot-hero {
-    width: 100%;
-    height: 420px;
-
-    background:
-    linear-gradient(rgba(0,0,0,0.70), rgba(0,0,0,0.70)),
-    url('images/mot-banner.jpg');
-
-    background-size: cover;
-    background-position: center;
-
-    display: flex;
-    justify-content: center;
-    align-items: center;
-
-    text-align: center;
-}
-
-.mot-hero-overlay h1 {
-    color: #fff;
-    font-size: 35px;
-    font-weight: 800;
-    margin-bottom: 18px;
-}
-
-.mot-hero-overlay p {
-    color: #fff;
-    font-size: 22px;
-}
-
-
-/* INTRO */
-.mot-intro-section {
-    background: #f5f1f1;
-    padding: 80px 70px;
-}
-
-.mot-intro-container {
-    display: flex;
-    align-items: center;
-    gap: 60px;
-}
-
-.mot-image,
-.mot-content {
-    flex: 1;
-}
-
-.mot-image img {
-    width: 100%;
-    border-radius: 25px;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
-}
-
-.mot-content h2 {
-    font-size: 35px;
-    margin-bottom: 25px;
-}
-
-.mot-content h2 span {
-    color: #b00017;
-}
-
-.mot-content p {
-    font-size: 20px;
-    line-height: 1.9;
-    margin-bottom: 22px;
-    color: #222;
-}
-
-
-/* FEATURES */
-.mot-features {
-    display: grid;
-    grid-template-columns: repeat(2,1fr);
-    gap: 20px;
-    margin-top: 35px;
-}
-
-.mot-feature-box {
-    background: #fff;
-
-    padding: 18px;
-
-    display: flex;
-    align-items: center;
-    gap: 15px;
-
-    border-left: 5px solid #b00017;
-
-    transition: 0.3s ease;
-}
-
-.mot-feature-box:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 10px 20px rgba(0,0,0,0.10);
-}
-
-.mot-feature-box img {
-    width: 30px;
-}
-
-.mot-feature-box span {
-    font-size: 17px;
-    font-weight: 600;
-}
-
-
-/* PROCESS */
-.mot-process-section {
-    background: #b00017;
-    padding: 80px 70px;
-}
-
-.mot-process-section h2 {
-    text-align: center;
-    color: #fff;
-    font-size: 35px;
-    margin-bottom: 50px;
-}
-
-.mot-process-grid {
-    display: grid;
-    grid-template-columns: repeat(3,1fr);
-    gap: 30px;
-}
-
-.mot-process-box {
-    background: rgba(255,255,255,0.08);
-
-    padding: 40px 30px;
-
-    text-align: center;
-
-    border-radius: 20px;
-
-    transition: 0.3s ease;
-}
-
-.mot-process-box:hover {
-    transform: translateY(-8px);
-    background: rgba(255,255,255,0.14);
-}
-
-.mot-number {
-    font-size: 55px;
-    color: #fff;
-    font-weight: 800;
-    margin-bottom: 20px;
-}
-
-.mot-process-box h3 {
-    color: #fff;
-    font-size: 24px;
-    margin-bottom: 18px;
-}
-
-.mot-process-box p {
-    color: #fff;
-    font-size: 18px;
-    line-height: 1.8;
-}
-
-
-/* CHECKS */
-.mot-checks-section {
-    background: #f5f1f1;
-    padding: 80px 70px;
-}
-
-.mot-checks-container {
-    display: flex;
-    align-items: center;
-    gap: 60px;
-}
-
-.mot-checks-content,
-.mot-check-image {
-    flex: 1;
-}
-
-.mot-check-image img {
-    width: 100%;
-    border-radius: 25px;
-}
-
-.mot-checks-content h2 {
-    font-size: 35px;
-    margin-bottom: 35px;
-}
-
-.mot-check-list {
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-}
-
-.mot-check-item {
-    display: flex;
-    align-items: center;
-    gap: 16px;
-
-    background: #fff;
-
-    padding: 18px 20px;
-
-    border-radius: 10px;
-
-    transition: 0.3s ease;
-}
-
-.mot-check-item:hover {
-    transform: translateX(8px);
-    box-shadow: 0 10px 18px rgba(0,0,0,0.08);
-}
-
-.mot-check-item img {
-    width: 28px;
-}
-
-.mot-check-item span {
-    font-size: 18px;
-    font-weight: 600;
-}
-
-
-/* CTA */
-.mot-cta-section {
-    background:
-    linear-gradient(rgba(0,0,0,0.70), rgba(0,0,0,0.70)),
-    url('images/mot-cta.jpg');
-
-    background-size: cover;
-    background-position: center;
-
-    text-align: center;
-
-    padding: 100px 20px;
-}
-
-.mot-cta-section h2 {
-    color: #fff;
-    font-size: 35px;
-    margin-bottom: 18px;
-}
-
-.mot-cta-section p {
-    color: #fff;
-    font-size: 22px;
-    margin-bottom: 35px;
-}
-
-.mot-cta-section a {
-    display: inline-block;
-
-    background: #b00017;
-    color: #fff;
-
-    padding: 16px 40px;
-
-    text-decoration: none;
-
-    font-size: 18px;
-    font-weight: 700;
-
-    border-radius: 8px;
-
-    transition: 0.3s ease;
-}
-
-.mot-cta-section a:hover {
-    background: #fff;
-    color: #b00017;
-}
-
-
-
-
-</style>

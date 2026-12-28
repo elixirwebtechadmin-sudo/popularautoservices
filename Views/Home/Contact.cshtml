@@ -1,343 +1,71 @@
 ﻿@{
     ViewBag.Title = "Contact";
 }
- # Popular Auto Services Contact Page Design (HTML + CSS)
-
-```html
-<!-- CONTACT HERO -->
-<section class="contact-hero">
-
-    <div class="contact-hero-overlay">
-
-        <h1>CONTACT US</h1>
-
-        <p>
-            Get in touch with Popular Auto Services for MOT testing,
-            repairs, servicing, and vehicle diagnostics.
-        </p>
-
+<section class="page-hero">
+    <img src="~/Images/site/about.jpg" width="1200" height="800" alt="" class="hero-photo" />
+    <div class="wrap">
+        <h1>Contact Us</h1>
+        <p>Get in touch with Popular Auto Services for MOT testing, repairs, servicing, and vehicle diagnostics.</p>
     </div>
-
 </section>
+<div class="hazard"></div>
 
-
-<!-- CONTACT SECTION -->
-<section class="contact-page-section">
-
-    <div class="contact-page-container">
-
-        <!-- LEFT -->
-        <div class="contact-form-box">
-
+<section class="section section-tint">
+    <div class="wrap contact-grid">
+        <div class="panel">
             <h2>Send Us A Message</h2>
-
-            <form>
-
-                <div class="form-group">
-                    <input type="text" placeholder="Your Name">
+            <form id="contactForm">
+                <div class="field">
+                    <label for="cName">Your Name</label>
+                    <input id="cName" type="text" autocomplete="name" required />
                 </div>
-
-                <div class="form-group">
-                    <input type="email" placeholder="Email Address">
+                <div class="field">
+                    <label for="cEmail">Email Address</label>
+                    <input id="cEmail" type="email" autocomplete="email" required />
                 </div>
-
-                <div class="form-group">
-                    <input type="text" placeholder="Phone Number">
+                <div class="field">
+                    <label for="cPhone">Phone Number</label>
+                    <input id="cPhone" type="tel" autocomplete="tel" required />
                 </div>
-
-                <div class="form-group">
-                    <input type="text" placeholder="Subject">
+                <div class="field">
+                    <label for="cSubject">Subject</label>
+                    <input id="cSubject" type="text" required />
                 </div>
-
-                <div class="form-group">
-                    <textarea placeholder="Your Message"></textarea>
+                <div class="field">
+                    <label for="cMessage">Your Message</label>
+                    <textarea id="cMessage" required></textarea>
                 </div>
-
-                <button type="submit">
-                    SEND MESSAGE
-                </button>
-
+                <button class="button" type="submit">Send message</button>
+                <p class="form-note" id="formNote" role="alert" tabindex="-1" hidden>Your message was not sent, because online messages are not available yet. Please call us on <a href="tel:+447973489539">+44 7973489539</a>.</p>
             </form>
-
         </div>
-
-
-        <!-- RIGHT -->
-        <div class="contact-details-box">
-
+        <div class="panel panel-red">
             <h2>Contact Information</h2>
-
-            <!-- ITEM -->
-            <div class="contact-item">
-
-                <div class="contact-icon">
-                    <i class="fa-solid fa-location-dot"></i>
-                </div>
-
-                <div class="contact-text">
-                    <h3>Address</h3>
-
-                    <p>
-                        13 Dixon Pl, East Kilbride <br>
-                        Glasgow G74 5JF, United Kingdom
-                    </p>
-                </div>
-
+            <ul class="info">
+                <li>
+                    <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                    <div><h3>Address</h3><p>13 Dixon Pl, East Kilbride<br />Glasgow G74 5JF, United Kingdom</p></div>
+                </li>
+                <li>
+                    <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                    <div><h3>Phone</h3><p><a href="tel:+447973489539">+44 7973489539</a></p></div>
+                </li>
+                <li>
+                    <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                    <div><h3>Email</h3><p>info@@jasautoservices.com</p></div>
+                </li>
+                <li>
+                    <i class="fa-regular fa-clock" aria-hidden="true"></i>
+                    <div><h3>Business Hours</h3><p>Mon - Fri: 8am - 5pm<br />Sat - Sun: Closed</p></div>
+                </li>
+                
+            </ul>
+            <div class="socials">
+                <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+                <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+                <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
             </div>
-
-
-            <!-- ITEM -->
-            <div class="contact-item">
-
-                <div class="contact-icon">
-                    <i class="fa-solid fa-phone"></i>
-                </div>
-
-                <div class="contact-text">
-                    <h3>Phone</h3>
-
-                    <p>
-                        +44 7973489539
-                    </p>
-                </div>
-
-            </div>
-
-
-            <!-- ITEM -->
-            <div class="contact-item">
-
-                <div class="contact-icon">
-                    <i class="fa-solid fa-envelope"></i>
-                </div>
-
-                <div class="contact-text">
-                    <h3>Email</h3>
-
-                    <p>
-                        info@jasautoservices.com
-                    </p>
-                </div>
-
-            </div>
-
-
-            <!-- ITEM -->
-            <div class="contact-item">
-
-                <div class="contact-icon">
-                    <i class="fa-regular fa-clock"></i>
-                </div>
-
-                <div class="contact-text">
-                    <h3>Business Hours</h3>
-
-                    <p>
-                        Mon - Thu : 8am - 5pm <br>
-                        Fri : 8am - 5pm <br>
-                        Sat : Closed <br>
-                        Sun : Closed
-                    </p>
-                </div>
-
-            </div>
-
-
-            <!-- SOCIAL -->
-            <div class="contact-socials">
-
-                <a href="#">
-                    <i class="fa-brands fa-facebook-f"></i>
-                </a>
-
-                <a href="#">
-                    <i class="fa-brands fa-instagram"></i>
-                </a>
-
-                <a href="#">
-                    <i class="fa-brands fa-whatsapp"></i>
-                </a>
-
-                <a href="#">
-                    <i class="fa-brands fa-youtube"></i>
-                </a>
-
-            </div>
-
         </div>
-
     </div>
-
 </section>
-
-
- >
- <style>
-    /* HERO */
-    .contact-hero {
-        width: 100%;
-        height: 420px;
-        background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)), url('images/contact-banner.jpg');
-        background-size: cover;
-        background-position: center;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        text-align: center;
-    }
-
-    .contact-hero-overlay h1 {
-        color: #fff;
-        font-size: 35px;
-        font-weight: 800;
-        margin-bottom: 20px;
-    }
-
-    .contact-hero-overlay p {
-        color: #fff;
-        font-size: 20px;
-        max-width: 850px;
-        margin: auto;
-        line-height: 1.7;
-    }
-
-
-    /* SECTION */
-    .contact-page-section {
-        padding: 90px 70px;
-        background: #f5f1f1;
-    }
-
-    .contact-page-container {
-        display: flex;
-        gap: 50px;
-    }
-
-
-    /* FORM */
-    .contact-form-box {
-        flex: 1;
-        background: #fff;
-        padding: 50px;
-        border-radius: 20px;
-        box-shadow: 0 10px 30px rgba(0,0,0,0.08);
-    }
-
-        .contact-form-box h2 {
-            font-size: 28px;
-            margin-bottom: 35px;
-        }
-
-    .form-group {
-        margin-bottom: 25px;
-    }
-
-        .form-group input,
-        .form-group textarea {
-            width: 100%;
-            padding: 18px 20px;
-            border: 2px solid #ddd;
-            border-radius: 10px;
-            font-size: 18px;
-            outline: none;
-            transition: 0.3s ease;
-        }
-
-            .form-group input:focus,
-            .form-group textarea:focus {
-                border-color: #c4001d;
-            }
-
-        .form-group textarea {
-            height: 180px;
-            resize: none;
-        }
-
-    .contact-form-box button {
-        background: #c4001d;
-        color: #fff;
-        border: none;
-        padding: 18px 40px;
-        font-size: 18px;
-        font-weight: 700;
-        border-radius: 8px;
-        cursor: pointer;
-        transition: 0.3s ease;
-    }
-
-        .contact-form-box button:hover {
-            background: #000;
-        }
-
-
-    /* DETAILS */
-    .contact-details-box {
-        flex: 1;
-        background: #b00017;
-        padding: 50px;
-        border-radius: 20px;
-        color: #fff;
-    }
-
-        .contact-details-box h2 {
-            font-size: 28px;
-            margin-bottom: 40px;
-        }
-
-    .contact-item {
-        display: flex;
-        gap: 22px;
-        margin-bottom: 35px;
-    }
-
-    .contact-icon i {
-        font-size: 34px;
-        margin-top: 20px;
-    }
-
-    .contact-text h3 {
-        font-size: 26px;
-        margin-bottom: 8px;
-    }
-
-    .contact-text p {
-        font-size: 20px;
-        line-height: 1.8;
-    }
-
-
-    /* SOCIAL */
-    .contact-socials {
-        display: flex;
-        gap: 18px;
-        margin-top: 35px;
-    }
-
-        .contact-socials a {
-            width: 58px;
-            height: 58px;
-            border: 2px solid #fff;
-            border-radius: 50%;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            color: #fff;
-            font-size: 24px;
-            text-decoration: none;
-            transition: 0.3s ease;
-        }
-
-            .contact-socials a:hover {
-                background: #fff;
-                color: #c4001d;
-                transform: translateY(-5px);
-            }
-
-
-    /* MAP */
-    .map-section iframe {
-        width: 100%;
-        height: 500px;
-        border: none;
-    }
-</style>
