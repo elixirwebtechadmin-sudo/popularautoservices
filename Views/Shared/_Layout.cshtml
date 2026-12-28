@@ -1,0 +1,184 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewBag.Title - JAS</title>
+    @Styles.Render("~/Content/css")
+    @Scripts.Render("~/bundles/modernizr")
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+</head>
+<body>
+    <div class="navbar navbar-inverse navbar-fixed-top custom-navbar">
+        <div class="container-fluid">
+
+            <!-- Mobile Toggle -->
+            <div class="navbar-header">
+
+                <button type="button"
+                        class="navbar-toggle"
+                        data-toggle="collapse"
+                        data-target="#mainNavbar">
+
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+
+                <!-- Logo -->
+                <a class="navbar-brand logo-section" href="@Url.Action("Index","Home")">
+                    <img src="~/Images/Logo.PNG" alt="Logo" />
+                </a>
+
+            </div>
+
+            <!-- Menu -->
+            <div class="collapse navbar-collapse" id="mainNavbar">
+
+                <ul class="nav navbar-nav navbar-right custom-menu">
+
+                    <li>@Html.ActionLink("Home", "Index", "Home")</li>
+
+                    <li><span>|</span></li>
+
+                    <li>@Html.ActionLink("About", "About", "Home")</li>
+
+                    <li><span>|</span></li>
+
+                    <li>@Html.ActionLink("MOT", "MOT", "Home")</li>
+
+                    <li><span>|</span></li>
+
+                    <li>@Html.ActionLink("Services", "Services", "Home")</li>
+
+                    <li><span>|</span></li>
+
+                    <li>@Html.ActionLink("Tyres", "Tyres", "Home")</li>
+
+                    <li><span>|</span></li>
+
+                    <li>@Html.ActionLink("Contact", "Contact", "Home")</li>
+
+                </ul>
+
+                @*@Html.Partial("_LoginPartial")*@
+
+            </div>
+
+        </div>
+    </div>
+    <div class="  body-content">
+        @RenderBody()
+    </div>
+        <footer>
+            <!-- CONTACT SECTION -->
+            <section class="contact-section">
+
+                <div class="contact-container">
+
+                    <!-- LEFT MAP -->
+                    <div class="contact-map">
+
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2244.330303356408!2d-4.209995123837372!3d55.77013499065677!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x48883969091931cb%3A0xf55fafb5a741676a!2sJAS%20Auto%20Services%20Private%20Limited!5e0!3m2!1sen!2sin!4v1778136972733!5m2!1sen!2sin" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+
+                    <!-- RIGHT INFO -->
+                    <div class="contact-info">
+
+                        <!-- ADDRESS -->
+                        <div class="info-box">
+
+                            <div class="info-icon">
+                                <img src="~/Images/Map.png" alt="Alternate Text" />
+                            </div>
+
+                            <div class="info-content">
+                                <h3>Address</h3>
+
+                                <p>
+                                    13 Dixon Pl, East Kilbride <br>
+                                    Glasgow G74 5JF, United Kingdom
+                                </p>
+                            </div>
+
+                        </div>
+
+                        <!-- HOURS -->
+                        <div class="info-box">
+
+                            <div class="info-icon">
+                                <img src="~/Images/Clock.png" alt="Alternate Text" />
+                            </div>
+
+                            <div class="info-content">
+                                <h3>Business Hours</h3>
+
+                                <p>
+                                    Mon-Thu: 8am - 5pm
+                                    Fri: 8.00am - 5.00pm
+                                    Sat: Closed
+                                    Sun: Closed
+                                </p>
+                            </div>
+
+                        </div>
+
+                        <!-- PHONE -->
+                        <div class="info-box">
+
+                            <div class="info-icon">
+                                <img src="~/Images/Call.png" alt="Alternate Text" />
+                            </div>
+
+                            <div class="info-content">
+                                <h3>Phone</h3>
+
+                                <p>
+                                    Tel: +44 7973489539
+                                </p>
+                            </div>
+
+                        </div>
+
+                        <!-- SOCIAL -->
+                        <div class="social-icons">
+
+                            <a href="#">
+                                <i class="fa-brands fa-facebook-f"></i>
+                            </a>
+
+                            <a href="#">
+                                <i class="fa-brands fa-instagram"></i>
+                            </a>
+
+                            <a href="#">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </a>
+
+                            <a href="#">
+                                <i class="fa-brands fa-youtube"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- BOTTOM STRIP -->
+            <div class="bottom-strip"></div>
+        </footer>
+  
+
+    @Scripts.Render("~/bundles/jquery")
+    @Scripts.Render("~/bundles/bootstrap")
+    @RenderSection("scripts", required: false)
+</body>
+</html>

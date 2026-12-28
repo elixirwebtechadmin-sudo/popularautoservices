@@ -1,0 +1,387 @@
+﻿@{
+    ViewBag.Title = "About";
+}
+ # JAS About Us Page (HTML + CSS)
+
+```html
+<!-- ABOUT HERO -->
+<section class="about-hero">
+
+    <div class="about-overlay">
+
+        <h1>ABOUT JAS AUTO SERVICES</h1>
+
+        <p>
+            Trusted MOT Testing, Repairs & Vehicle Servicing
+            in East Kilbride.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT INTRO -->
+<section class="about-section">
+
+    <div class="about-container">
+
+        <!-- LEFT -->
+        <div class="about-image">
+            <img src="~/Images/about.jpg" alt="About JAS">
+        </div>
+
+        <!-- RIGHT -->
+        <div class="about-content">
+
+            <h2>
+                Why Customers Trust <span>JAS</span>
+            </h2>
+
+            <p>
+                JAS Auto Services is a trusted and professional MOT
+                testing and vehicle repair centre based in East Kilbride.
+                With years of experience in vehicle diagnostics,
+                servicing, bodywork, and mechanical repairs, we are
+                committed to delivering reliable workmanship and
+                outstanding customer service.
+            </p>
+
+            <p>
+                Our fully equipped workshop and experienced technicians
+                ensure every vehicle receives the highest level of care.
+                From MOT testing and tyre works to advanced diagnostics
+                and repairs, we provide fast turnaround times,
+                competitive pricing, and quality service you can trust.
+            </p>
+
+
+            <!-- FEATURES -->
+            <div class="about-features">
+
+                <div class="feature-box">
+                    <img src="~/Images/ListIcon.png" alt="">
+                    <span>DVSA Approved MOT Centre</span>
+                </div>
+
+                <div class="feature-box">
+                    <img src="~/Images/ListIcon.png" alt="">
+                    <span>Experienced Technicians</span>
+                </div>
+
+                <div class="feature-box">
+                    <img src="~/Images/ListIcon.png" alt="">
+                    <span>Quick Turnaround Time</span>
+                </div>
+
+                <div class="feature-box">
+                    <img src="~/Images/ListIcon.png" alt="">
+                    <span>Affordable Pricing</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- STATS -->
+<section class="stats-section">
+
+    <div class="stats-container">
+
+        <div class="stat-box">
+            <h3>10+</h3>
+            <p>Years Experience</p>
+        </div>
+
+        <div class="stat-box">
+            <h3>2500+</h3>
+            <p>Vehicles Serviced</p>
+        </div>
+
+        <div class="stat-box">
+            <h3>100%</h3>
+            <p>Customer Satisfaction</p>
+        </div>
+
+        <div class="stat-box">
+            <h3>24/7</h3>
+            <p>Customer Support</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- WORKSHOP GALLERY -->
+<section class="gallery-section">
+
+    <h2>OUR WORKSHOP</h2>
+
+    <div class="gallery-grid">
+
+        <img src="~/Images/ws1.jpg" alt="">
+        <img src="~/Images/ws2.jpg" alt="">
+        <img src="~/Images/ws3.jpg" alt="">
+        <img src="~/Images/ws4.jpg" alt="">
+
+    </div>
+
+</section>
+
+
+<!-- CTA -->
+<section class="about-cta">
+
+    <h2>Need Reliable MOT & Vehicle Repairs?</h2>
+
+    <p>
+        Book your appointment today with JAS Auto Services.
+    </p>
+
+    <a href="#">CONTACT US</a>
+
+</section>
+ <style>
+/* HERO */
+.about-hero {
+    width: 100%;
+    height: 350px;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+    url('images/about-banner.jpg');
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+
+.about-overlay h1 {
+    color: #fff;
+    font-size: 35px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.about-overlay p {
+    color: #fff;
+    font-size: 20px;
+}
+
+
+/* ABOUT SECTION */
+.about-section {
+    padding: 90px 70px;
+    background: #f5f1f1;
+}
+
+.about-container {
+    display: flex;
+    align-items: center;
+    gap: 70px;
+}
+
+.about-image {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.18);
+}
+
+.about-content {
+    flex: 1;
+}
+
+.about-content h2 {
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.about-content h2 span {
+    color: #c4001d;
+}
+
+.about-content p {
+    font-size: 20px;
+    line-height: 1.9;
+    margin-bottom: 25px;
+    color: #222;
+}
+
+
+/* FEATURES */
+.about-features {
+    margin-top: 40px;
+
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 25px;
+}
+
+.feature-box {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    background: #fff;
+    padding: 18px;
+
+    border-left: 5px solid #c4001d;
+
+    transition: 0.3s ease;
+}
+
+.feature-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.10);
+}
+
+.feature-box img {
+    width: 35px;
+}
+
+.feature-box span {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+
+/* STATS */
+.stats-section {
+    background: #b00017;
+    padding: 70px;
+}
+
+.stats-container {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 30px;
+}
+
+.stat-box {
+    background: rgba(255,255,255,0.08);
+
+    text-align: center;
+
+    padding: 40px 20px;
+
+    border-radius: 20px;
+
+    transition: 0.3s ease;
+}
+
+.stat-box:hover {
+    transform: translateY(-8px);
+    background: rgba(255,255,255,0.14);
+}
+
+.stat-box h3 {
+    color: #fff;
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.stat-box p {
+    color: #fff;
+    font-size: 20px;
+}
+
+
+/* GALLERY */
+.gallery-section {
+    padding: 90px 70px;
+    background: #f5f1f1;
+}
+
+.gallery-section h2 {
+    text-align: center;
+    font-size: 25px;
+    margin-bottom: 50px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 25px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+
+    border-radius: 20px;
+
+    transition: 0.4s ease;
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.04);
+}
+
+
+/* CTA */
+.about-cta {
+    background:
+    linear-gradient(rgba(0,0,0,0.70), rgba(0,0,0,0.70)),
+    url('images/cta-bg.jpg');
+
+    background-size: cover;
+    background-position: center;
+
+    padding: 100px 20px;
+
+    text-align: center;
+}
+
+.about-cta h2 {
+    color: #fff;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.about-cta p {
+    color: #fff;
+    font-size: 20px;
+    margin-bottom: 40px;
+}
+
+.about-cta a {
+    display: inline-block;
+
+    background: #c4001d;
+    color: #fff;
+
+    padding: 18px 45px;
+
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: 700;
+
+    border-radius: 8px;
+
+    transition: 0.3s ease;
+}
+
+.about-cta a:hover {
+    background: #fff;
+    color: #c4001d;
+}
+
+
+</style>
+
