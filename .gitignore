@@ -1,5 +1,5 @@
 # Build output
-[Bb]in/
+# bin/ is NOT ignored: this repo holds the published site, which needs its DLLs
 [Oo]bj/
 [Oo]ut/
 [Dd]ebug/
