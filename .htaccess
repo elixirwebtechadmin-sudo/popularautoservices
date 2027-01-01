@@ -1,0 +1,22 @@
+DirectoryIndex index.php
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+# The includes folder is not for visitors
+RewriteRule (^|/)includes/ - [F,L]
+RewriteRule ^README\.md$ - [F,L]
+# Addresses used by the old version of the site
+RewriteRule ^Home(/Index)?/?$ / [R=301,L,NC]
+RewriteRule ^Home/About/?$ /about.php [R=301,L,NC]
+RewriteRule ^Home/MOT/?$ /mot.php [R=301,L,NC]
+RewriteRule ^Home/Services/?$ /services.php [R=301,L,NC]
+RewriteRule ^Home/Tyres/?$ /tyres.php [R=301,L,NC]
+RewriteRule ^Home/Contact/?$ /contact.php [R=301,L,NC]
+</IfModule>
+
+<IfModule mod_expires.c>
+ExpiresActive On
+ExpiresByType image/jpeg "access plus 1 month"
+ExpiresByType image/png "access plus 1 month"
+</IfModule>
