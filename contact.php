@@ -15,14 +15,14 @@ require __DIR__ . '/includes/header.php';
 
 <section class="section section-tint">
     <div class="wrap contact-grid">
-        <div class="panel">
+        <div class="panel" id="message">
             <h2>Send Us A Message</h2>
             <?php if ($formStatus === 'sent'): ?>
             <p class="form-note" role="status">Thank you. Your message has been sent and we will get back to you.</p>
             <?php elseif ($formStatus !== ''): ?>
             <p class="form-note" role="alert"><?= htmlspecialchars($formStatus) ?></p>
             <?php endif; ?>
-            <form id="contactForm" method="post" action="contact.php#contactForm">
+            <form id="contactForm" method="post" action="contact.php#message">
                 <div class="hp" aria-hidden="true"><label for="cWebsite">Leave this empty</label><input id="cWebsite" name="website" type="text" tabindex="-1" autocomplete="off" /></div>
                 <div class="field">
                     <label for="cName">Your Name</label>

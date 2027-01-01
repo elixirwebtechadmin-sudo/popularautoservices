@@ -38,7 +38,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
     if (field('website') !== '') {
         // Hidden box filled in: almost certainly a spam bot. Do not send.
-        header('Location: contact.php?sent=1#contactForm');
+        header('Location: contact.php?sent=1#message');
         exit;
     }
     if ($name === '' || $phone === '' || $subject === '' || $message === '') {
@@ -60,7 +60,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $mailSubject = '=?UTF-8?B?' . base64_encode('Website: ' . $subject) . '?=';
 
         if (mail($contactTo, $mailSubject, $body, $headers, '-f' . $contactFrom)) {
-            header('Location: contact.php?sent=1#contactForm');
+            header('Location: contact.php?sent=1#message');
             exit;
         }
         $formStatus = 'Sorry, your message could not be sent. Please call +44 7973489539 or email popularautoservices@gmail.com.';
